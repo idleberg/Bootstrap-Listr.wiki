@@ -44,4 +44,4 @@ Specify whether to display the file extension (**not recommended**). Possible va
 
 ### custom_title
 
-Specify a page title, overriding the default *Index of <url>*
+Specify a page title, overriding the default *Index of (URL)*
