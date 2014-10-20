@@ -1,4 +1,4 @@
-*Work in progress*
+``*Work in progress*
 
 ## general
 
@@ -24,7 +24,7 @@ Specify whether clicking the table head will sort the corresponding column. Addi
 
 ### enable_viewer
 
-Specify whether to load certain files into a Bootstrap modal. Additional Javascript libraries will be loaded when set to `true`. Possible values: boolean
+Specify whether to load certain files into a [Bootstrap Modal](http://getbootstrap.com/javascript/#modals). Additional Javascript libraries will be loaded when set to `true`. Possible values: boolean
 
 ### enable_search
 
