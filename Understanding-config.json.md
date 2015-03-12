@@ -143,3 +143,23 @@ Specify an icon font. Additional assets will be loaded when using [Font Awesome]
 
 `fa-lg|fa-2x|fa-3x|fa-4x|fa-5x|fa-border|fa-fw`  
 Specify styles appended to Font Awesome icons. Requires `icons` set to `fontawesome` or `fa-files`. See [Font Awesome documentation](http://fontawesome.io/examples/) for details.
+
+## viewer
+
+Specify which file types will be available in the viewer modal. There are currently five different kinds of modals available.
+
+## highlight
+
+### theme
+
+Specify a theme for the [Highlight.js](https://highlightjs.org/). Requires assets to be loaded from CDN.
+
+## keys
+
+### dropbox_app
+
+Specify the app key for your Dropbox saver dropin. See the [Dropbox documentation](https://www.dropbox.com/developers/dropins/saver) for details.
+
+### google_analytics
+
+Specify the user ID for Google Analytics.
