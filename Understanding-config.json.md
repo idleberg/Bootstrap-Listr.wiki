@@ -87,22 +87,22 @@ Specify whether to wrap the table inside a `table-responsive` class. See [Bootst
 ### modal_size
 
 `modal-lg|modal-sm`  
-Specify the size of the viewer modal, requires `enable_viewer` to be enabled. See [Bootstrap documentation](http://getbootstrap.com/javascript/#modals-sizes) for details.
+Specify the size of the viewer modal. Requires `enable_viewer` to be enabled. See [Bootstrap documentation](http://getbootstrap.com/javascript/#modals-sizes) for details.
 
 ### button_primary
 
 `btn-default|btn-primary|btn-success|btn-info|btn-warning|btn-danger|btn-link`  
-Specify style of the primary button in the viewer modal, requires `enable_viewer` set to `true`. See [Bootstrap documentation](http://getbootstrap.com/css/#buttons-options) for details.
+Specify style of the primary button in the viewer modal. Requires `enable_viewer` set to `true`. See [Bootstrap documentation](http://getbootstrap.com/css/#buttons-options) for details.
 
 ### button_default
 
 `btn-default|btn-primary|btn-success|btn-info|btn-warning|btn-danger|btn-link`  
-Specify style of the default button in the viewer modal, requires `enable_viewer` set to `true`. See [Bootstrap documentation](http://getbootstrap.com/css/#buttons-options) for details.
+Specify style of the default button in the viewer modal. Requires `enable_viewer` set to `true`. See [Bootstrap documentation](http://getbootstrap.com/css/#buttons-options) for details.
 
 ### button_highlight
 
 `btn-default|btn-primary|btn-success|btn-info|btn-warning|btn-danger|btn-link`  
-Specify style of the highlight button in the viewer modal, requires `enable_viewer` and `enable_highlight` set to `true`. See [Bootstrap documentation](http://getbootstrap.com/css/#buttons-options) for details.
+Specify style of the highlight button in the viewer modal. Requires `enable_viewer` and `enable_highlight` set to `true`. See [Bootstrap documentation](http://getbootstrap.com/css/#buttons-options) for details.
 
 ### column_name
 
@@ -118,7 +118,7 @@ Specify the width of the file-date column. See [Bootstrap documentation](http://
 
 ### input_size
 
-Specify the size of the search form, requires `enable_search` set to `true`. See [Bootstrap documentation](http://getbootstrap.com/css/#forms-control-sizes) for details.
+Specify the size of the search form. Requires `enable_search` set to `true`. See [Bootstrap documentation](http://getbootstrap.com/css/#forms-control-sizes) for details.
 
 ### tablerow_folders
 
@@ -133,3 +133,13 @@ Specify the style of file table-rows. See [Bootstrap documentation](http://getbo
 ### theme
 
 Specify a Bootstrap theme. Supports [Bootswatch](https://bootswatch.com/) and [M8tro](http://idleberg.github.io/m8tro-bootstrap/) themes.
+
+### icons
+
+`glyphicons|fontawesome|fa-files`  
+Specify an icon font. Additional assets will be loaded when using [Font Awesome](http://fontawesome.io/).
+
+### fontawesome_style
+
+`fa-lg|fa-2x|fa-3x|fa-4x|fa-5x|fa-border|fa-fw`  
+Specify styles appended to Font Awesome icons. Requires `icons` set to `fontawesome` or `fa-files`. See [Font Awesome documentation](http://fontawesome.io/examples/) for details.
