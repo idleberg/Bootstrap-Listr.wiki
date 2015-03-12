@@ -4,42 +4,55 @@
 
 ### rootdir
 
-Default path to the folder containing the files accessible in your Browser. The default is set to `./_public/`
+Default path to the folder containing the files accessible in your Browser. The default is set to `./_public/`. Please note that the root directory is omitted from the URL.
 
 ### dependencies
 
-Specify whether to load third-party resources locally or from CDN. Possible values: `local`, `cdn`
+`cdn|local|pack`  
+Specify whether to load third-party resources locally or from CDN.
 
 ### locale
 
-Not yet (fully) supported, but here you will be able to specify the default language, e.g. `en_US`
+Specify the default language, e.g. `en_US` for English or `de_DE` for German
 
 ### text_direction
 
-Specify text direction for `locale`. Possible values: `ltr`, `rtl`
+`ltr|rtl`  
+Set the text direction for the `locale` to left-to-right (default) or right-to-left.
 
 ### enable_sort
 
-Specify whether clicking the table head will sort the corresponding column. Additional Javascript libraries will be loaded when set to `true`. Possible values: boolean
+`boolean`  
+Specify whether clicking the table head will sort the corresponding column. Additional Javascript libraries will be loaded when set to `true`.
 
 ### enable_viewer
 
-Specify whether to load certain files into a [Bootstrap Modal](http://getbootstrap.com/javascript/#modals). Additional Javascript libraries will be loaded when set to `true`. Possible values: boolean
+`boolean`  
+Specify whether to load certain files into a [Bootstrap Modal](http://getbootstrap.com/javascript/#modals). Additional Javascript libraries will be loaded when set to `true`. 
 
 ### enable_search
 
-Specify whether to add a search input to filter contained files and folders. Additional Javascript libraries will be loaded when set to `true`. Possible values: boolean
+`boolean`  
+Specify whether to add a search input to filter contained files and folders. Additional Javascript libraries will be loaded when set to `true`.
 
 ### autofocus_search
 
-Specify whether to focus the search input on page load. Possible values: boolean
+`boolean`  
+Specify whether to focus the search input on page load.
 
 ### share_button
 
+`boolean`  
 Specify whether to add share options to the View button. Possible values: boolean
+
+### share_icons
+
+`boolean`  
+Add icons to the share options. Requires Font Awesome icons to be enabled.
 
 ### hide_extension
 
+`boolean`  
 Specify whether to display the file extension (**not recommended**). Possible values: boolean
 
 ### custom_title
