@@ -81,10 +81,55 @@ Specify the breadcrumb style, if available. Bootstrap does not offer alternate s
 
 ### responsive_table
 
+`boolean`  
 Specify whether to wrap the table inside a `table-responsive` class. See [Bootstrap documentation](http://getbootstrap.com/css/#tables-responsive) for details.
 
 ### modal_size
 
-`modal-lg|modal-sm`
-
+`modal-lg|modal-sm`  
 Specify the size of the viewer modal, requires `enable_viewer` to be enabled. See [Bootstrap documentation](http://getbootstrap.com/javascript/#modals-sizes) for details.
+
+### button_primary
+
+`btn-default|btn-primary|btn-success|btn-info|btn-warning|btn-danger|btn-link`  
+Specify style of the primary button in the viewer modal, requires `enable_viewer` set to `true`. See [Bootstrap documentation](http://getbootstrap.com/css/#buttons-options) for details.
+
+### button_default
+
+`btn-default|btn-primary|btn-success|btn-info|btn-warning|btn-danger|btn-link`  
+Specify style of the default button in the viewer modal, requires `enable_viewer` set to `true`. See [Bootstrap documentation](http://getbootstrap.com/css/#buttons-options) for details.
+
+### button_highlight
+
+`btn-default|btn-primary|btn-success|btn-info|btn-warning|btn-danger|btn-link`  
+Specify style of the highlight button in the viewer modal, requires `enable_viewer` and `enable_highlight` set to `true`. See [Bootstrap documentation](http://getbootstrap.com/css/#buttons-options) for details.
+
+### column_name
+
+Specify the width of the file-name column. See [Bootstrap documentation](http://getbootstrap.com/css/#grid-responsive-resets) for details.
+
+### column_size
+
+Specify the width of the file-size column. See [Bootstrap documentation](http://getbootstrap.com/css/#grid-responsive-resets) for details.
+
+### column_age
+
+Specify the width of the file-date column. See [Bootstrap documentation](http://getbootstrap.com/css/#grid-responsive-resets) for details.
+
+### input_size
+
+Specify the size of the search form, requires `enable_search` set to `true`. See [Bootstrap documentation](http://getbootstrap.com/css/#forms-control-sizes) for details.
+
+### tablerow_folders
+
+`active|success|info|warning|danger`  
+Specify the style of folder table-rows. See [Bootstrap documentation](http://getbootstrap.com/css/#tables-contextual-classes) for details.
+
+### tablerow_files
+
+`active|success|info|warning|danger`  
+Specify the style of file table-rows. See [Bootstrap documentation](http://getbootstrap.com/css/#tables-contextual-classes) for details.
+
+### theme
+
+Specify a Bootstrap theme. Supports [Bootswatch](https://bootswatch.com/) and [M8tro](http://idleberg.github.io/m8tro-bootstrap/) themes.
