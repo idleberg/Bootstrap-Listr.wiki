@@ -53,8 +53,38 @@ Add icons to the share options. Requires Font Awesome icons to be enabled.
 ### hide_extension
 
 `boolean`  
-Specify whether to display the file extension (**not recommended**). Possible values: boolean
+Specify whether to display the file extension (**not recommended**).
 
 ### custom_title
 
 Specify a page title, overriding the default *Index of (URL)*
+
+## assets
+
+Location of assets when dependencies are loaded via CDN, can be absolute or relative.
+
+## bootstrap
+
+### fluid_grid
+
+`boolean`  
+Specify whether the page is wrapped in a `container` or `container-fluid`. See [Bootstrap documentation](http://getbootstrap.com/css/#overview-container) for details.
+
+### table_style
+
+`table-hover|table-striped|table-bordered|table-condensed`  
+Specify basic styling of the table. See [Bootstrap documentation](http://getbootstrap.com/css/#tables) for details.
+
+### breadcrumb_style
+
+Specify the breadcrumb style, if available. Bootstrap does not offer alternate styles, but some themes do (e.g. `breadcrumb-inverse`).
+
+### responsive_table
+
+Specify whether to wrap the table inside a `table-responsive` class. See [Bootstrap documentation](http://getbootstrap.com/css/#tables-responsive) for details.
+
+### modal_size
+
+`modal-lg|modal-sm`
+
+Specify the size of the viewer modal, requires `enable_viewer` to be enabled. See [Bootstrap documentation](http://getbootstrap.com/javascript/#modals-sizes) for details.
