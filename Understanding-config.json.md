@@ -62,7 +62,7 @@ Specify a page title, overriding the default *Index of (URL)*
 ### read_chunks
 
 `boolean`
-Specify whether to use `[readfile_chunked()](http://teddy.fr/2007/11/28/how-serve-big-files-through-php/)` to read files
+Specify whether to use [`readfile_chunked()`](http://teddy.fr/2007/11/28/how-serve-big-files-through-php/) to read files
 
 ## assets
 
