@@ -35,6 +35,16 @@ Specify whether to load certain files into a [Bootstrap Modal](http://getbootstr
 `boolean`  
 Specify whether to add a search input to filter contained files and folders. Additional Javascript libraries will be loaded when set to `true`.
 
+### enable_highlight
+
+`boolean`  
+Specify whether to add a syntax highlighter for the viewer modal. Additional Javascript libraries will be loaded when set to `true`.
+
+### auto_highlight
+
+`boolean` 
+By default, source code isn't highlighted in the viewer modal, but requires the user to press a button. This setting enables auto-highlighting. Can be slow with huge syntax.
+
 ### autofocus_search
 
 `boolean`  
