@@ -60,10 +60,10 @@ Specify whether to add share options to the View button. Possible values: boolea
 `boolean`  
 Add icons to the share options. Requires Font Awesome icons to be enabled.
 
-### hide_dotfile
+### hide_dotfiles
 
 `boolean`  
-Specify whether to display “dot files”, can be overridden in `ignored_files`.
+Specify whether to display “dot files”, can be overridden in [`ignored_files`](#ignored_files).
 
 ### hide_extension
 
@@ -183,3 +183,8 @@ Specify the app key for your Dropbox saver dropin. See the [Dropbox documentatio
 ### google_analytics
 
 Specify the user ID for Google Analytics.
+
+## ignored_files
+
+`array`
+An array of files and folders that will be excluded from the directory view
