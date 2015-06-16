@@ -187,4 +187,9 @@ Specify the user ID for Google Analytics.
 ## ignored_files
 
 `array`
-An array of files and folders that will be excluded from the directory view
+An array of files and folders that will be excluded from the directory view.
+
+## hidden_files
+
+`array`
+An array of files and folders that will be hidden from the directory view. Press the Alt-key to reveal those.
