@@ -60,6 +60,11 @@ Specify whether to add share options to the View button. Possible values: boolea
 `boolean`  
 Add icons to the share options. Requires Font Awesome icons to be enabled.
 
+### hide_dotfile
+
+`boolean`  
+Specify whether to display “dot files”, can be overridden in `ignored_files`.
+
 ### hide_extension
 
 `boolean`  
