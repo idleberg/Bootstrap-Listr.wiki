@@ -184,6 +184,25 @@ Specify the app key for your Dropbox saver dropin. See the [Dropbox documentatio
 
 Specify the user ID for Google Analytics.
 
+## icons
+
+### ios_version
+
+`7|8`
+Depending on the specified iOS version, different icon-sizes will be used. See [this documentation](https://developer.apple.com/library/mac/documentation/AppleApplications/Reference/SafariWebContent/ConfiguringWebApplications/ConfiguringWebApplications.html) for details.
+
+### metro_tile_color
+
+Specify the tile's background color, ommit the leading hash-symbol (`ff0000`, not `#ff0000`)
+
+## opengraph
+
+Specify [OpenGraph](http://ogp.me/) tags for your site.
+
+## columns
+
+Specify which table columns will be displayed by default.
+
 ## ignored_files
 
 `array`
