@@ -7,6 +7,8 @@ Shortcut | Description
 
 # HTML5 Player
 
+Please note that the seeking capability depends on the video format. It looks like it works best with MPEG4 movies, at least in Google Chrome.
+
 Shortcut | Description
 ---------|-------------
 <kbd>Space</kbd> | Play/pause
