@@ -168,6 +168,10 @@ Specify styles appended to Font Awesome icons. Requires `icons` set to `fontawes
 
 Specify which file types will be available in the viewer modal. There are currently five different kinds of modals available.
 
+### alt_load
+
+Source code and text files are injected by JavaScript. By default, the modal will show once the file is loaded. However, since this might cause a delay for very large files, you can enable `alt_load`. This will immediately show the viewer modal and then wait for the file to be loaded.
+
 ## highlight
 
 ### theme
