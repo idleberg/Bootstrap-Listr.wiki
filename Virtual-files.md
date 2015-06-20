@@ -12,6 +12,14 @@ Through virtual files, you can bring together your actual files with cloud-based
         "name": "Two women seated on bench, interior"
     }
 
+### SoundCloud
+
+    {
+        "id": "210910118",
+        "type": "tracks", // can be tracks|playlist|groups
+        "url": "https://soundcloud.com/brainfeeder/thundercat-them-changes",
+        "name": "Thundercat - Them Changes"
+    }
 ### Vimeo
 
     {
@@ -21,7 +29,7 @@ Through virtual files, you can bring together your actual files with cloud-based
 
 ### YouTube
 
-{
-    "id": "vg0Ozh46mak",
-    "name": "BADBADNOTGOOD - Bugg'n"
-}
+    {
+        "id": "vg0Ozh46mak",
+        "name": "BADBADNOTGOOD - Bugg'n"
+    }
