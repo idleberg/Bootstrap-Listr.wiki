@@ -11,12 +11,12 @@ Through virtual files, you can bring together your actual files with cloud-based
 * `name` Photo caption (optional)
 
 ```json
-    {
-        "id": "3334093628",
-        "user": "george_eastman_house",
-        "album": "72157614812011773",
-        "name": "Two women seated on bench, interior"
-    }
+{
+    "id": "3334093628",
+    "user": "george_eastman_house",
+    "album": "72157614812011773",
+    "name": "Two women seated on bench, interior"
+}
 ```
 
 ### SoundCloud
@@ -26,28 +26,35 @@ Through virtual files, you can bring together your actual files with cloud-based
 * `url` Track URL
 * `name` Music title (optional)
 
-    {
-        "id": "210910118",
-        "type": "tracks", // can be tracks|playlist|groups
-        "url": "https://soundcloud.com/brainfeeder/thundercat-them-changes",
-        "name": "Thundercat - Them Changes"
-    }
+```json
+{
+    "id": "210910118",
+    "type": "tracks",
+    "url": "https://soundcloud.com/brainfeeder/thundercat-them-changes",
+    "name": "Thundercat - Them Changes"
+}
+```
+
 ### Vimeo
 
 * `id` Video ID
 * `name` Video caption (optional)
 
-    {
-        "id": "48551671",
-        "name": "Until the Quiet Comes"
-    }
+```json
+{
+    "id": "48551671",
+    "name": "Until the Quiet Comes"
+}
+```
 
 ### YouTube
 
 * `id` Video ID
 * `name` Video caption (optional)
 
-    {
-        "id": "vg0Ozh46mak",
-        "name": "BADBADNOTGOOD - Bugg'n"
-    }
+```json
+{
+    "id": "vg0Ozh46mak",
+    "name": "BADBADNOTGOOD - Bugg'n"
+}
+```
