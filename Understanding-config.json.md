@@ -80,7 +80,7 @@ Specify whether to display “dot files”, can be overridden in [`ignored_files
 
 *2.1 and later*
 
-### `virtual_files`
+### virtual_files
 
 This reads [special JSON files](https://github.com/idleberg/Bootstrap-Listr/wiki/Virtual-files) to embed cloud-hosted media from Flickr, SoundCloud, Vimeo and YouTube abd treats them like regular files. Requires the viewer modal to be [enabled](#enable_viewer).
 
