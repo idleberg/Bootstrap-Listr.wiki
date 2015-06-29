@@ -45,6 +45,9 @@ Key | Values | Description
 **input_size** | `string`| Specify the size of the search form. Requires `enable_search` set to `true`. See [Bootstrap documentation](http://getbootstrap.com/css/#forms-control-sizes) for details.
 **tablerow_folders** | `string` | Specify the style of folder table-rows. See [Bootstrap documentation](http://getbootstrap.com/css/#tables-contextual-classes) for details.
 **tablerow_files** | `string` | Specify the style of file table-rows. See [Bootstrap documentation](http://getbootstrap.com/css/#tables-contextual-classes) for details.
+**tablerow_links** | `string` | Specify the style of links in table-rows. See [Bootstrap documentation](http://getbootstrap.com/css/#tables-contextual-classes) for details. *2.1 and later*
+**hidden_files_row** | `string` | Specify the style of table-rows for hidden file. See [Bootstrap documentation](http://getbootstrap.com/css/#tables-contextual-classes) for details. *2.1 and later*
+**hidden_files_links** | `string` | Specify the style of links for hidden file. See [Bootstrap documentation](http://getbootstrap.com/css/#tables-contextual-classes) for details. *2.1 and later*
 **theme** | `string` | Specify a Bootstrap theme. Supports [Bootswatch](https://bootswatch.com/) and [M8tro](http://idleberg.github.io/m8tro-bootstrap/) themes.
 **icons** | `string` | Specify an icon font. Additional assets will be loaded when using [Font Awesome](http://fontawesome.io/).
 **fontawesome_style** | `string` | Specify styles appended to Font Awesome icons. Requires `icons` set to `fontawesome` or `fa-files`. See [Font Awesome documentation](http://fontawesome.io/examples/) for details.
