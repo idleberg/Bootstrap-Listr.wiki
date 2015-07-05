@@ -5,7 +5,7 @@
 Key | Values | Description
 ----|--------|------------
 **rootdir** | `string` | Default path to the folder containing the files accessible in your Browser. The default is set to `./_public/`. Please note that the root directory is omitted from the URL.
-**dependencies** | `string` | Specify whether to load third-party resources locally or from CDN.
+**dependencies** | `string` | Specify whether to load third-party resources locally or from CDN. *2.1 and below*
 **locale** | `string`| Specify the default language, e.g. `en_US` for English or `de_DE` for German
 **text_direction** | `string` | Set the text direction for the `locale` to left-to-right (default) or right-to-left.
 **enable_sort** | `boolean` | Specify whether clicking the table head will sort the corresponding column. Additional Javascript libraries will be loaded when set to `true`.
@@ -20,6 +20,7 @@ Key | Values | Description
 **virtual_files** | `boolean` | This reads [special JSON files](https://github.com/idleberg/Bootstrap-Listr/wiki/Virtual-files) to embed cloud-hosted media from Flickr, SoundCloud, Vimeo and YouTube abd treats them like regular files. Requires the viewer modal to be [enabled](#enable_viewer). *2.2 and later*
 **hide_extension** | `boolean`| Specify whether to display the file extension (**not recommended**).
 **custom_title** | `string` | Specify a page title, overriding the default *Index of (URL)*
+**concat_assets** | `string` | Concatenate all assets, set by `gulp merge` task. *2.2 and later*
 **read_chunks** | `boolean` | Specify whether to use [`readfile_chunked()`](http://teddy.fr/2007/11/28/how-serve-big-files-through-php/) to read files. *2.0.6 and later*
 
 ## assets
