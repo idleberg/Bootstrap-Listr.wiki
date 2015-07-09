@@ -32,11 +32,13 @@ Location of assets when dependencies are loaded via CDN, can be absolute or rela
 Key | Values | Description
 ----|--------|------------
 **fluid_grid** | `boolean` |Specify whether the page is wrapped in a `container` or `container-fluid`. See [Bootstrap documentation](http://getbootstrap.com/css/#overview-container) for details.
-**table_style** | `string` | Specify basic styling of the table. See [Bootstrap documentation](http://getbootstrap.com/css/#tables) for details.
+**body_style** | `string` | Specify [background](http://getbootstrap.com/css/#helper-classes-backgrounds) of the body. *2.2 and later*
+**container_style** | `string` | Specify [background](http://getbootstrap.com/css/#helper-classes-backgrounds) of the main container. *2.2 and later*
+**table_style** | `string` | Specify [style](http://getbootstrap.com/css/#tables] and [background](http://getbootstrap.com/css/#helper-classes-backgrounds) of the table.
 **breadcrumb_style** | `string` | Specify the breadcrumb style, if available. Bootstrap does not offer alternate styles, but some themes do (e.g. `breadcrumb-inverse`).
 **responsive_table** | `boolean` | Specify whether to wrap the table inside a `table-responsive` class. See [Bootstrap documentation](http://getbootstrap.com/css/#tables-responsive) for details.
 **sticky_footer** | `boolean` | Specify whether to show the file summary in a sticky footer at the bottom of your page, rather than in the table footer. *2.2 and later*
-**modal_style** | `string` | Specify the [size](http://getbootstrap.com/javascript/#modals-sizes) and [background style](http://getbootstrap.com/css/#helper-classes-backgrounds) of the viewer modal. Requires `enable_viewer` to be enabled. *Prior to version 2.2, this option was name `modal_size`*
+**modal_style** | `string` | Specify the [size](http://getbootstrap.com/javascript/#modals-sizes) and [background](http://getbootstrap.com/css/#helper-classes-backgrounds) of the viewer modal. Requires `enable_viewer` to be enabled. *Prior to version 2.2, this option was name `modal_size`*
 **button_primary** | `string` | Specify style of the primary button in the viewer modal. Requires `enable_viewer` set to `true`. See [Bootstrap documentation](http://getbootstrap.com/css/#buttons-options) for details.
 **button_default** | `string` | Specify style of the default button in the viewer modal. Requires `enable_viewer` set to `true`. See [Bootstrap documentation](http://getbootstrap.com/css/#buttons-options) for details.
 **button_highlight** | `string` | Specify style of the highlight button in the viewer modal. Requires `enable_viewer` and `enable_highlight` set to `true`. See [Bootstrap documentation](http://getbootstrap.com/css/#buttons-options) for details.
