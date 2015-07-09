@@ -53,7 +53,7 @@ Key | Values | Description | Availability
 **hidden_files_links** | `string` | Specify the style of links for hidden file. See [Bootstrap documentation](http://getbootstrap.com/css/#tables-contextual-classes) for details.  | `>=2.1`
 **theme** | `string` | Specify a Bootstrap theme. Supports [Bootswatch](https://bootswatch.com/) and [M8tro](http://idleberg.github.io/m8tro-bootstrap/) themes. | `>=2.0`
 **icons** | `string` | Specify an icon font. Additional assets will be loaded when using [Font Awesome](http://fontawesome.io/). Accepts `fa`, `fa-files` and `glyphicons`. | `>=2.0`
-**fontawesome_style** | `string` | Specify styles appended to Font Awesome icons. Requires `icons` set to `fontawesome` or `fa-files`. See [Font Awesome documentation](http://fontawesome.io/examples/) for details.
+**fontawesome_style** | `string` | Specify styles appended to Font Awesome icons. Requires `icons` set to `fontawesome` or `fa-files`. See [Font Awesome documentation](http://fontawesome.io/examples/) for details. | `>=2.0`
 
 ## viewer
 
