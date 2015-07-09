@@ -36,7 +36,7 @@ Key | Values | Description
 **breadcrumb_style** | `string` | Specify the breadcrumb style, if available. Bootstrap does not offer alternate styles, but some themes do (e.g. `breadcrumb-inverse`).
 **responsive_table** | `boolean` | Specify whether to wrap the table inside a `table-responsive` class. See [Bootstrap documentation](http://getbootstrap.com/css/#tables-responsive) for details.
 **sticky_footer** | `boolean` | Specify whether to show the file summary in a sticky footer at the bottom of your page, rather than in the table footer. *2.2 and later*
-**modal_size** | `string` | Specify the size of the viewer modal. Requires `enable_viewer` to be enabled. See [Bootstrap documentation](http://getbootstrap.com/javascript/#modals-sizes) for details.
+**modal_style** | `string` | Specify the [size](http://getbootstrap.com/javascript/#modals-sizes) and [background style](http://getbootstrap.com/css/#helper-classes-backgrounds) of the viewer modal. Requires `enable_viewer` to be enabled. *Prior to version 2.2, this option was name `modal_size`*
 **button_primary** | `string` | Specify style of the primary button in the viewer modal. Requires `enable_viewer` set to `true`. See [Bootstrap documentation](http://getbootstrap.com/css/#buttons-options) for details.
 **button_default** | `string` | Specify style of the default button in the viewer modal. Requires `enable_viewer` set to `true`. See [Bootstrap documentation](http://getbootstrap.com/css/#buttons-options) for details.
 **button_highlight** | `string` | Specify style of the highlight button in the viewer modal. Requires `enable_viewer` and `enable_highlight` set to `true`. See [Bootstrap documentation](http://getbootstrap.com/css/#buttons-options) for details.
