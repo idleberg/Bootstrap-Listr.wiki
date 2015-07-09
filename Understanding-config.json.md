@@ -38,7 +38,7 @@ Key | Values | Description | Availability
 **breadcrumb_style** | `string` | Specify the breadcrumb style, if available. Bootstrap does not offer alternate styles, but some themes do (e.g. `breadcrumb-inverse`). | `>=2.0`
 **responsive_table** | `boolean` | Specify whether to wrap the table inside a `table-responsive` class. See [Bootstrap documentation](http://getbootstrap.com/css/#tables-responsive) for details. | `>=2.0`
 **sticky_footer** | `boolean` | Specify whether to show the file summary in a sticky footer at the bottom of your page, rather than in the table footer. | `>=2.2`
-**modal_style** | `string` | Specify the [size](http://getbootstrap.com/javascript/#modals-sizes) and [background](http://getbootstrap.com/css/#helper-classes-backgrounds) of the viewer modal. Requires `enable_viewer` to be enabled.  | `>=2.2`
+**modal_style** | `string` | Specify the [size](http://getbootstrap.com/javascript/#modals-sizes) and [background](http://getbootstrap.com/css/#helper-classes-backgrounds) of the viewer modal. Requires `enable_viewer` to be enabled. *Prior to version 2.2, this option was name `modal_size`* | `>=2.2`
 **button_primary** | `string` | Specify style of the primary button in the viewer modal. Requires `enable_viewer` set to `true`. See [Bootstrap documentation](http://getbootstrap.com/css/#buttons-options) for details.
 **button_default** | `string` | Specify style of the default button in the viewer modal. Requires `enable_viewer` set to `true`. See [Bootstrap documentation](http://getbootstrap.com/css/#buttons-options) for details.
 **button_highlight** | `string` | Specify style of the highlight button in the viewer modal. Requires `enable_viewer` and `enable_highlight` set to `true`. See [Bootstrap documentation](http://getbootstrap.com/css/#buttons-options) for details.
@@ -61,7 +61,7 @@ Specify which file types will be available in the viewer modal. There are curren
 
 Key | Values | Description | Availability
 ----|--------|-------------|-------------
-**alt_load** | `boolean` | Source code and text files are injected by JavaScript. By default, the modal will show once the file is loaded. However, since this might cause a delay for very large files, you can enable `alt_load`. This will immediately show the viewer modal and then wait for the file to be loaded.  | `>=2.2
+**alt_load** | `boolean` | Source code and text files are injected by JavaScript. By default, the modal will show once the file is loaded. However, since this might cause a delay for very large files, you can enable `alt_load`. This will immediately show the viewer modal and then wait for the file to be loaded.  | `>=2.2`
 
 ## highlight
 
