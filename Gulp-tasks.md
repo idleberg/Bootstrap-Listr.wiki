@@ -10,7 +10,7 @@ Task          | Description
 `depends`     | Specify the source for all dependencies
 `clean`       | Delete dist-folder
 `debug`       | Add Bootlint and jQuery source map
-`hljs`        | Specify default Highlighter.js style-sheet
+`hjs`         | Specify default Highlighter.js style-sheet
 `jsmin`       | Minify config.json
 `lint`        | Run tasks to lint all CSS and JavaScript
 `reset`       | Reset config.json to default
