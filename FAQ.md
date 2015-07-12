@@ -12,4 +12,4 @@ If you run Bootstrap Listr in `/html/files`, this should be `RewriteBase files/`
 
 ## Why are there no Glyphicons displayed when using Bootswatch?
 
-This likely happens when you are serving assets a CDN. Only the default Bootstrap theme is hosted with Glyphicons, for all other themes you must either server assets locally or use a differen icon set.
+This likely happens when you are serving assets a CDN. Only the default Bootstrap theme is hosted with Glyphicons, for all other themes you must either server assets locally or use a different icon set.
