@@ -2,7 +2,7 @@
 
 ## Why am I getting a 403 error when visiting the `_public` folder?
 
-All files and folders inside `_public` are remapped, hence you should not point your browser to `_public`, but to it's parent folder. 
+All files and folders inside `_public` are remapped, hence you should not point your browser to `_public`, but to its parent folder. 
 
 ## Why am I getting a 404 error when clicking a link?
 
