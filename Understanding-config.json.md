@@ -4,7 +4,7 @@
 
 Key | Values | Description | Availability
 ----|--------|-------------|-------------
-**rootdir** | `string` | Default path to the folder containing the files accessible in your Browser. The default is set to `./_public/`. Please note that the root directory is omitted from the URL. | `>=2.0`
+<a id="rootdir">**rootdir**</a> | `string` | Default path to the folder containing the files accessible in your Browser. The default is set to `./_public/`. Please note that the root directory is omitted from the URL. | `>=2.0`
 **dependencies** | `string` | Specify whether to load third-party resources locally or from CDN. | `<=2.1`
 **locale** | `string`| Specify the default language, e.g. `en_US` for English or `de_DE` for German | `>=2.0`
 **text_direction** | `string` | Set the text direction for the `locale` to left-to-right (default) or right-to-left. | `>=2.0`
