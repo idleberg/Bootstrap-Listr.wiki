@@ -13,3 +13,7 @@ If you run Bootstrap Listr in `/html/files`, this should be `RewriteBase files/`
 ## Why are there no Glyphicons displayed when using Bootswatch?
 
 This likely happens when you are serving assets a CDN. Only the default Bootstrap theme is hosted with Glyphicons, for all other themes you must either server assets locally or use a different icon set.
+
+## Why are CDN-hosted assets not protocol-relative URLs?
+
+“Now that SSL is [encouraged for everyone](https://www.eff.org/encrypt-the-web-report) and [doesn’t have performance concerns](https://istlsfastyet.com/), **this technique is now an anti-pattern**. If the asset you need is available on SSL, then **always** use the `https://` asset.” —*Paul Irish* ([via](http://www.paulirish.com/2010/the-protocol-relative-url/))
