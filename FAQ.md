@@ -14,25 +14,26 @@ If you run Bootstrap Listr in `/html/files`, this should be `RewriteBase files/`
 
 The `.htaccess` file is not supported with nginx. Here is a working nginx configuration:
 
-    server {
-        root /var/www/books;
+```nginx
+server {
+    root /var/www/books;
 
-        location / {
-            index index.php;
-            # Below is the .htaccess equivalence
-            if (!-e $request_filename) {
-               rewrite ^(.+)$ /index.php?path=$1;
-            }
-        }
-
-        location ~ \.php$ {
-            include /etc/nginx/fastcgi_params;
-            fastcgi_pass unix:/var/run/php-fastcgi/php.sock;
-            fastcgi_index index.php;
-            fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+    location / {
+        index index.php;
+        # Below is the .htaccess equivalence
+        if (!-e $request_filename) {
+           rewrite ^(.+)$ /index.php?path=$1;
         }
     }
 
+    location ~ \.php$ {
+        include /etc/nginx/fastcgi_params;
+        fastcgi_pass unix:/var/run/php-fastcgi/php.sock;
+        fastcgi_index index.php;
+        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+    }
+}
+```
 ## Why are there no Glyphicons displayed when using Bootswatch?
 
 This likely happens when you are serving assets a CDN. Only the default Bootstrap theme is hosted with Glyphicons, for all other themes you must either server assets locally or use a different icon set.
