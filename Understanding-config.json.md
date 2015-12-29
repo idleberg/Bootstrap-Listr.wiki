@@ -21,7 +21,7 @@ Key | Values | Description | Availability
 **hide_extension** | `boolean`| Specify whether to display the file extension (**not recommended**). | `>=2.0`
 **custom_title** | `string` | Specify a page title, overriding the default *Index of (URL)* | `>=2.0`
 **concat_assets** | `string` | Concatenate all assets, set by `gulp merge` task. | `>=2.2`
-**process_checksum** | `boolean`| Display SHA checksum below file, if checksum file is present. [Details here](https://github.com/idleberg/Bootstrap-Listr/wiki/Checksums).| `>=2.3.`
+**process_checksum** | `boolean`| Display SHA checksum below file, if checksum file is present. [Details here](https://github.com/idleberg/Bootstrap-Listr/wiki/Provide-checksum-files).| `>=2.3.`
 **read_chunks** | `boolean` | Specify whether to use [`readfile_chunked()`](http://teddy.fr/2007/11/28/how-serve-big-files-through-php/) to read files. | `>=2.0.6`
 
 ## assets
@@ -108,4 +108,4 @@ An array of files and folders that will be hidden from the directory view. Hold 
 
 `array`
 
-An array of file extensions that contain supported[SHA checksums](https://github.com/idleberg/Bootstrap-Listr/wiki/Checksums). *2.3 and later*
+An array of file extensions that contain supported[SHA checksums](https://github.com/idleberg/Bootstrap-Listr/wiki/Provide-checksum-files). *2.3 and later*
