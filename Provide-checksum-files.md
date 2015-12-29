@@ -12,7 +12,7 @@ $ shasum somefile.iso > somefile.iso.sha1sum
 # List files
 $ ls -1
 somefile.iso
-somefile.sha1sum
+somefile.iso.sha1sum
 ```
 
 With both files uploaded to your public folder, the dear listing should now show the checksum below the file name.
