@@ -108,4 +108,4 @@ An array of files and folders that will be hidden from the directory view. Hold 
 
 `array`
 
-An array of file extensions that contain supported[SHA checksums](https://github.com/idleberg/Bootstrap-Listr/wiki/Provide-checksum-files). *2.3 and later*
+An array of file extensions that contain supported [SHA checksums](https://github.com/idleberg/Bootstrap-Listr/wiki/Provide-checksum-files). *2.3 and later*
