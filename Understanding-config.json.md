@@ -81,8 +81,8 @@ Key | Values | Description
 
 Key | Values | Description | Availability
 ----|--------|-------------|-------------
-**ios_version** | `7|8` | Depending on the specified iOS version, different icon-sizes will be used. See [this documentation] | < 2.3 (https://developer.apple.com/library/mac/documentation/AppleApplications/Reference/SafariWebContent/ConfiguringWebApplications/ConfiguringWebApplications.html) for details.
-**metro_tile_color** | `string` | Specify the tile's background color, ommit the leading hash-symbol (`ff0000`, not `#ff0000`) | > 2.0
+**ios_version** | `7|8` | Depending on the specified iOS version, different icon-sizes will be used. See [this documentation] | <=2.3 (https://developer.apple.com/library/mac/documentation/AppleApplications/Reference/SafariWebContent/ConfiguringWebApplications/ConfiguringWebApplications.html) for details.
+**metro_tile_color** | `string` | Specify the tile's background color, ommit the leading hash-symbol (`ff0000`, not `#ff0000`) | >=2.0
 
 ## opengraph
 
