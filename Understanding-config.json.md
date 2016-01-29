@@ -28,6 +28,12 @@ Key | Values | Description | Availability
 
 Location of assets when dependencies are loaded via CDN, can be absolute or relative.
 
+Key | Values | Description | Availability
+----|--------|-------------|-------------
+**append_css** | `array` | Append style-sheets to the header | `>=2.0`
+**append_js** | `array` | Append scripts to the footer. As of 2.3, you can optionally pass resources as an array containing script URL and additional attributes (e.g. `async` and/or `defer`)  | `>=2.0`
+**prepend_js** | `array` | Prepend scripts to the header, otherwise same as `append_js` | `>=2.3`
+
 ## bootstrap
 
 Key | Values | Description | Availability
