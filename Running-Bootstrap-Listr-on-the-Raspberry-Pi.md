@@ -17,7 +17,7 @@ sudo apt-get install -y nodejs
 sudo apt-get npm
 ```
 
-# Server
+## Server
 
 In this example, we're going to use [nginx](http://nginx.org/) as our web-server.
 
