@@ -6,7 +6,7 @@ This guide will show you the steps to setup a Raspberry Pi to run Bootstrap-List
 
 ## Node and npm
 
-By default, Raspian ships with Node 0.10 without `npm`, so we need to update using the [steps provided](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions) on the Node website.
+By default, Raspian ships with Node 0.10 and no `npm`, so we need to update using the [steps provided](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions) on the Node website.
 
 ```bash
 # Upgrade Node to 4.x
