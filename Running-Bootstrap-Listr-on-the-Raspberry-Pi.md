@@ -17,11 +17,11 @@ sudo apt-get install -y nodejs
 sudo apt-get npm
 ```
 
-## Server
+## Server/PHP
 
-In this example, we're going to use [nginx](http://nginx.org/) as our web-server.
+In this example, we're going to use [nginx](http://nginx.org/) as our web-server and [php-fpm](http://php-fpm.org/) as our FastCGI Process Manager for PHP.
 
 ```bash
 # Install nginx
-sudo apt-get nginx
+sudo apt-get nginx php5-fpm
 ```
