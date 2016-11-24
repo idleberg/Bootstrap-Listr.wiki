@@ -35,11 +35,11 @@ server {
 }
 ```
 
-## How can I enable/disable the viewer modal for certain file types
+## How can I enable/disable the viewer modal for certain file types?
 
 The configuration for the viewer modal can be adjusted in `config.json`. There are currently 9 categories for different kinds of modals to choose from.
 
-## How can I add syntax highlighting for an unsupported language
+## How can I add syntax highlighting for an unsupported language?
 
 If the language is supported by [highlight.js](http://highlightjs.org), you can add it to the `highlight.languages` key in `config.json`. Make sure the language is also in the `viewer.source` key. Run the build task for the changes to take effect.
 
