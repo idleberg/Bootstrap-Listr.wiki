@@ -50,3 +50,15 @@ This likely happens when you are serving assets a CDN. Only the default Bootstra
 ## Why are CDN-hosted assets not protocol-relative URLs?
 
 “Now that SSL is [encouraged for everyone](https://www.eff.org/encrypt-the-web-report) and [doesn’t have performance concerns](https://istlsfastyet.com/), **this technique is now an anti-pattern**. If the asset you need is available on SSL, then **always** use the `https://` asset.” —*Paul Irish* ([via](http://www.paulirish.com/2010/the-protocol-relative-url/))
+
+## How can I hide the counter in Bootstrap v2.3?
+
+Since the counter is pure CSS, you will have to add a rule to hide it:
+
+```css
+.table tr::before {
+    content: '';
+}
+```
+
+Custom style sheets can be appended by specifying an array of URLs in `config.json`.
