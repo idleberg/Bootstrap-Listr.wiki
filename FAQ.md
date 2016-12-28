@@ -62,3 +62,5 @@ Since the counter is pure CSS, you will have to add a rule to hide it:
 ```
 
 Custom style sheets can be appended by specifying an array of URLs in `config.json`.
+
+Alternatively, you could edit `src\scss\table.scss` before building, but **this is not recommended!**
