@@ -10,9 +10,9 @@ You will likely have to specify `RewriteBase`. Open the `.htaccess` file in the 
 
 If you run Bootstrap Listr in `/html/files`, this should be `RewriteBase files/`.
 
-## Why am I getting 404 errors on subfolders with nginx?
+## Why am I getting 404 errors on subfolders with _nginx_?
 
-The `.htaccess` file is not supported with nginx. Here is a working nginx configuration:
+The `.htaccess` file is not supported with _nginx_. Here is a working _nginx_ configuration:
 
 ```nginx
 server {
@@ -27,9 +27,10 @@ server {
     }
 
     location ~ \.php$ {
-        include /etc/nginx/fastcgi_params;
+        include fastcgi_params;
         fastcgi_pass unix:/var/run/php-fastcgi/php.sock;
         fastcgi_index index.php;
+        fastcgi_param HTTP_PROXY ""; # Mitigates https://httpoxy.org vulnerability
         fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
     }
 }
@@ -50,6 +51,8 @@ This likely happens when you are serving assets a CDN. Only the default Bootstra
 ## Why are CDN-hosted assets not protocol-relative URLs?
 
 “Now that SSL is [encouraged for everyone](https://www.eff.org/encrypt-the-web-report) and [doesn’t have performance concerns](https://istlsfastyet.com/), **this technique is now an anti-pattern**. If the asset you need is available on SSL, then **always** use the `https://` asset.” —*Paul Irish* ([via](http://www.paulirish.com/2010/the-protocol-relative-url/))
+
+Still have doubts? [Try it YOURSELF and experience the difference](http://www.httpvshttps.com) in your own browser.
 
 ## How can I hide the counter in Bootstrap v2.3?
 
